@@ -1,0 +1,1897 @@
+<!DOCTYPE html>
+<html lang="id" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kholish Kamil — Portofolio Pribadi</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+      /** @type {import('tailwindcss').Config} */
+      globalThis.tailwind = globalThis.tailwind || {};
+      globalThis.tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "light-primary": "#0B132B",
+              "light-on-primary": "#FFFFFF",
+              "light-primary-container": "#131A33",
+              "light-on-primary-container": "#DBE1FF",
+              "light-secondary": "#006494",
+              "light-on-secondary": "#FFFFFF",
+              "light-secondary-container": "#CBE6FF",
+              "light-on-secondary-container": "#00344F",
+              "light-tertiary": "#6C5C44",
+              "light-on-tertiary": "#FFFFFF",
+              "light-tertiary-container": "#F6DFC0",
+              "light-on-tertiary-container": "#251A07",
+              "light-error": "#BA1A1A",
+              "light-on-error": "#FFFFFF",
+              "light-error-container": "#FFDAD6",
+              "light-on-error-container": "#93000A",
+              "light-background": "#F9F9FF",
+              "light-on-background": "#111C2D",
+              "light-surface": "#F9F9FF",
+              "light-surface-container-lowest": "#FFFFFF",
+              "light-surface-container-low": "#F0F3FF",
+              "light-surface-container": "#E7EEFF",
+              "light-surface-container-high": "#DEE8FF",
+              "light-surface-container-highest": "#D8E3FB",
+              "light-on-surface": "#111C2D",
+              "light-on-surface-variant": "#45464D",
+              "light-outline": "#76767E",
+              "light-outline-variant": "#C6C6CE",
+              "dark-primary": "#BEC5E5",
+              "dark-on-primary": "#282F49",
+              "dark-primary-container": "#0B132B",
+              "dark-on-primary-container": "#DBE1FF",
+              "dark-secondary": "#8ECDFF",
+              "dark-on-secondary": "#00344F",
+              "dark-secondary-container": "#026C9F",
+              "dark-on-secondary-container": "#CEE7FF",
+              "dark-tertiary": "#D9C4A5",
+              "dark-on-tertiary": "#3B2E19",
+              "dark-tertiary-container": "#3B2E19",
+              "dark-on-tertiary-container": "#F6DFC0",
+              "dark-error": "#FFB4AB",
+              "dark-on-error": "#690005",
+              "dark-error-container": "#93000A",
+              "dark-on-error-container": "#FFDAD6",
+              "dark-background": "#081425",
+              "dark-on-background": "#D8E3FB",
+              "dark-surface": "#081425",
+              "dark-surface-container-lowest": "#040E1F",
+              "dark-surface-container-low": "#111C2D",
+              "dark-surface-container": "#152031",
+              "dark-surface-container-high": "#1F2A3C",
+              "dark-surface-container-highest": "#2A3548",
+              "dark-on-surface": "#D8E3FB",
+              "dark-on-surface-variant": "#C6C6CE",
+              "dark-outline": "#909098",
+              "dark-outline-variant": "#3C475A",
+            },
+            borderRadius: {
+              sm: "6px",
+              DEFAULT: "8px",
+              md: "12px",
+              lg: "16px",
+              xl: "24px",
+              full: "9999px",
+            },
+            spacing: {
+              "gutter-xs": "4px",
+              "gutter-sm": "8px",
+              "gutter-md": "16px",
+              "gutter-lg": "24px",
+              "gutter-xl": "32px",
+              "section-sm": "48px",
+              "section-lg": "80px",
+            },
+            fontFamily: {
+              display: ['"Mulish"', "sans-serif"],
+              headline: ['"Mulish"', "sans-serif"],
+              title: ['"Instrument Sans"', "sans-serif"],
+              body: ['"Instrument Sans"', "sans-serif"],
+              label: ['"Instrument Sans"', "sans-serif"],
+            },
+            fontSize: {
+              "display-lg": [
+                "48px",
+                {
+                  lineHeight: "56px",
+                  letterSpacing: "-0.5px",
+                  fontWeight: "700",
+                },
+              ],
+              "display-lg-mobile": [
+                "32px",
+                {
+                  lineHeight: "40px",
+                  letterSpacing: "-0.25px",
+                  fontWeight: "700",
+                },
+              ],
+              "headline-lg": [
+                "36px",
+                {
+                  lineHeight: "44px",
+                  letterSpacing: "-0.25px",
+                  fontWeight: "700",
+                },
+              ],
+              "headline-lg-mobile": [
+                "26px",
+                {
+                  lineHeight: "34px",
+                  letterSpacing: "-0.15px",
+                  fontWeight: "700",
+                },
+              ],
+              "headline-md": [
+                "24px",
+                { lineHeight: "32px", letterSpacing: "0px", fontWeight: "600" },
+              ],
+              "title-lg": [
+                "20px",
+                { lineHeight: "28px", letterSpacing: "0px", fontWeight: "600" },
+              ],
+              "title-md": [
+                "16px",
+                { lineHeight: "24px", letterSpacing: "0px", fontWeight: "600" },
+              ],
+              "body-lg": [
+                "18px",
+                { lineHeight: "28px", letterSpacing: "0px", fontWeight: "400" },
+              ],
+              "body-md": [
+                "15px",
+                { lineHeight: "24px", letterSpacing: "0px", fontWeight: "400" },
+              ],
+              "label-lg": [
+                "14px",
+                {
+                  lineHeight: "20px",
+                  letterSpacing: "0.1px",
+                  fontWeight: "600",
+                },
+              ],
+              "label-md": [
+                "13px",
+                {
+                  lineHeight: "18px",
+                  letterSpacing: "0.2px",
+                  fontWeight: "500",
+                },
+              ],
+              "label-sm": [
+                "12px",
+                {
+                  lineHeight: "16px",
+                  letterSpacing: "0.3px",
+                  fontWeight: "500",
+                },
+              ],
+            },
+            transitionDuration: {
+              "state-change": "150ms",
+              "surface-enter": "240ms",
+            },
+            transitionDelay: {
+              "state-change": "0ms",
+              "surface-enter": "0ms",
+            },
+            transitionTimingFunction: {
+              "state-change": "cubic-bezier(0.2, 0, 0, 1)",
+              "surface-enter": "cubic-bezier(0.2, 0, 0, 1)",
+            },
+          },
+        },
+      };
+      if (typeof module !== "undefined")
+        module.exports = globalThis.tailwind.config;
+    </script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Mulish:wght@600;700;800&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
+      rel="stylesheet"
+    />
+    <style>
+      .material-symbols-outlined,
+      .material-symbols-rounded,
+      .material-symbols-sharp,
+      .material-icons {
+        display: inline-block;
+        width: 1em;
+        height: 1em;
+        line-height: 1 !important;
+        box-sizing: content-box;
+        overflow: hidden;
+        white-space: nowrap;
+        direction: ltr;
+        vertical-align: middle;
+      }
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+    </style>
+  </head>
+  <body class="bg-dark-surface text-dark-on-surface font-body antialiased">
+    <div
+      class="min-h-[1024px] flex flex-col bg-dark-surface text-dark-on-surface"
+      data-stitch-vh="min-h-[1024px]===min-h-screen"
+    >
+      <!-- Navbar Minimalis -->
+      <header
+        class="sticky top-0 z-30 bg-dark-surface border-b border-dark-outline-variant"
+      >
+        <div
+          class="max-w-6xl mx-auto px-gutter-lg md:px-gutter-xl h-20 flex items-center justify-between gap-gutter-md"
+        >
+          <a
+            href="#beranda"
+            class="inline-flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-secondary rounded-md"
+          >
+            <span
+              class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-dark-surface-container border border-dark-outline-variant font-headline text-title-md text-dark-secondary"
+              data-design-text-token="title-md"
+              >MK</span
+            >
+            <span
+              class="font-headline text-title-lg text-dark-on-surface"
+              data-design-text-token="title-lg"
+              >Muhammad Kholish Kamil</span
+            >
+          </a>
+
+          <nav
+            aria-label="Navigasi utama"
+            class="hidden md:flex items-center gap-gutter-xl"
+          >
+            <a
+              href="#tentang"
+              class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-secondary transition-colors duration-state-change ease-state-change"
+              data-design-text-token="label-lg"
+              >Tentang</a
+            >
+            <a
+              href="#proyek"
+              class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-secondary transition-colors duration-state-change ease-state-change"
+              data-design-text-token="label-lg"
+              >Proyek</a
+            >
+            <a
+              href="#pengalaman"
+              class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-secondary transition-colors duration-state-change ease-state-change"
+              data-design-text-token="label-lg"
+              >Pengalaman</a
+            >
+            <a
+              href="#sertifikat"
+              class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-secondary transition-colors duration-state-change ease-state-change"
+              data-design-text-token="label-lg"
+              >Sertifikat</a
+            >
+            <a
+              href="#kontak"
+              data-component-id="button-primary"
+              data-component-type="button"
+              data-component-variant="primary"
+              class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded-md bg-dark-secondary text-dark-on-secondary hover:bg-dark-on-secondary-container transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-secondary"
+            >
+              <span
+                class="font-label text-label-lg"
+                data-design-text-token="label-lg"
+                >Hubungi Saya</span
+              >
+            </a>
+          </nav>
+
+          <!-- Mobile Menu Toggle -->
+          <button
+            id="mobile-menu-toggle"
+            data-component-id="button-icon"
+            data-component-type="button"
+            data-component-variant="icon"
+            type="button"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            aria-label="Buka menu navigasi"
+            class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-md bg-dark-surface-container text-dark-on-surface border border-dark-outline-variant hover:border-dark-secondary hover:text-dark-secondary transition-colors duration-state-change ease-state-change"
+          >
+            <span
+              class="material-symbols-outlined text-title-lg"
+              aria-hidden="true"
+              >menu</span
+            >
+          </button>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div
+          id="mobile-menu"
+          class="hidden md:hidden border-t border-dark-outline-variant bg-dark-surface-container-low px-gutter-lg py-gutter-md"
+        >
+          <div class="flex flex-col gap-gutter-sm">
+            <a
+              href="#tentang"
+              class="mobile-nav-link py-2 font-label text-label-lg text-dark-on-surface-variant hover:text-dark-secondary"
+              data-design-text-token="label-lg"
+              >Tentang</a
+            >
+            <a
+              href="#proyek"
+              class="mobile-nav-link py-2 font-label text-label-lg text-dark-on-surface-variant hover:text-dark-secondary"
+              data-design-text-token="label-lg"
+              >Proyek</a
+            >
+            <a
+              href="#pengalaman"
+              class="mobile-nav-link py-2 font-label text-label-lg text-dark-on-surface-variant hover:text-dark-secondary"
+              data-design-text-token="label-lg"
+              >Pengalaman</a
+            >
+            <a
+              href="#sertifikat"
+              class="mobile-nav-link py-2 font-label text-label-lg text-dark-on-surface-variant hover:text-dark-secondary"
+              data-design-text-token="label-lg"
+              >Sertifikat</a
+            >
+            <a
+              href="#kontak"
+              class="mobile-nav-link mt-gutter-xs inline-flex items-center justify-center px-5 py-2.5 rounded-md bg-dark-secondary text-dark-on-secondary font-label text-label-lg"
+              data-design-text-token="label-lg"
+              >Hubungi Saya</a
+            >
+          </div>
+        </div>
+      </header>
+
+      <main class="flex-1">
+        <!-- Hero Section -->
+        <section
+          id="beranda"
+          class="max-w-6xl mx-auto px-gutter-lg md:px-gutter-xl pt-section-sm pb-section-sm md:pt-section-lg md:pb-section-lg"
+        >
+          <div
+            class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center"
+          >
+            <div class="lg:col-span-7 flex flex-col items-start gap-gutter-lg">
+              <span
+                data-component-id="chip-with-icon"
+                data-component-type="chip"
+                data-component-variant="with-icon"
+                class="inline-flex items-center gap-gutter-sm px-3.5 py-1.5 rounded-full bg-dark-surface-container text-dark-secondary border border-dark-outline-variant"
+              >
+                <span
+                  class="material-symbols-outlined text-label-lg"
+                  aria-hidden="true"
+                  >verified</span
+                >
+                <span
+                  class="font-label text-label-md"
+                  data-design-text-token="label-md"
+                  >IT Support, Web &amp; UI/UX</span
+                >
+              </span>
+
+              <h1
+                data-component-id="typography-display"
+                data-component-type="typography"
+                data-component-variant="display"
+                data-design-text-token="display-lg"
+                class="font-display text-display-lg-mobile md:text-display-lg text-dark-on-surface text-balance"
+              >
+                Menghadirkan solusi teknis dan antarmuka digital yang rapi serta
+                fungsional
+              </h1>
+
+              <p
+                data-component-id="typography-body"
+                data-component-type="typography"
+                data-component-variant="body"
+                data-design-text-token="body-lg"
+                class="font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty"
+              >
+                Nihao, saya Muhammad Kholish Kamil. Lulusan Teknik Informatika
+                yang terbiasa menangani dukungan teknis, pengelolaan sistem, dan
+                pengembangan antarmuka web dengan pendekatan yang terstruktur
+                dan solutif.
+              </p>
+
+              <div
+                class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs"
+              >
+                <a
+                  href="#proyek"
+                  data-component-id="button-primary"
+                  data-component-type="button"
+                  data-component-variant="primary"
+                  class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded-md bg-dark-secondary text-dark-on-secondary hover:bg-dark-on-secondary-container transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-secondary"
+                >
+                  <span
+                    class="font-label text-label-lg"
+                    data-design-text-token="label-lg"
+                    >Lihat Proyek</span
+                  >
+                </a>
+
+                <a
+                  href="#kontak"
+                  data-component-id="button-secondary"
+                  data-component-type="button"
+                  data-component-variant="secondary"
+                  class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded-md bg-dark-surface-container text-dark-on-surface border border-dark-outline-variant hover:border-dark-secondary hover:text-dark-secondary transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-secondary"
+                >
+                  <span
+                    class="font-label text-label-lg"
+                    data-design-text-token="label-lg"
+                    >Hubungi Saya</span
+                  >
+                </a>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5 flex justify-start lg:justify-end">
+              <div
+                class="w-full max-w-sm rounded-xl bg-dark-surface-container border border-dark-outline-variant p-gutter-sm"
+              >
+                <img
+                  src="images/fotooo.jpeg"
+                  alt="Foto profil Muhammad Kholish Kamil"
+                  class="w-full aspect-square object-cover object-top rounded-lg"
+                />
+                <div
+                  class="px-gutter-sm pt-gutter-md pb-gutter-xs flex items-center justify-between gap-gutter-sm"
+                >
+                  <span
+                    class="font-label text-label-md text-dark-on-surface"
+                    data-design-text-token="label-md"
+                    >Depok, Indonesia</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Tentang Saya & Keahlian -->
+        <section
+          id="tentang"
+          class="border-t border-dark-outline-variant bg-dark-surface-container-low"
+        >
+          <div
+            class="max-w-6xl mx-auto px-gutter-lg md:px-gutter-xl py-section-sm md:py-section-lg flex flex-col gap-gutter-xl"
+          >
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+              <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+                <span
+                  class="font-label text-label-sm text-dark-tertiary uppercase"
+                  data-design-text-token="label-sm"
+                  >Tentang Saya</span
+                >
+                <h2
+                  class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface text-balance"
+                  data-design-text-token="headline-lg"
+                >
+                  Pendekatan sistematis untuk dukungan teknis dan solusi digital
+                </h2>
+              </div>
+
+              <div class="lg:col-span-7 flex flex-col gap-gutter-md max-w-prose">
+                <p
+                  class="font-body text-body-md text-dark-on-surface-variant text-pretty"
+                  data-design-text-token="body-md"
+                >
+                  Sebagai lulusan Teknik Informatika dengan pengalaman IT
+                  Support, saya terbiasa menangani kebutuhan teknis mulai dari
+                  perancangan atau pengembangan. Hal ini membantu saya
+                  memahami kendala pengguna secara langsung sekaligus menyusun
+                  solusi teknis atau antarmuka yang tepat sasaran.
+                </p>
+                <p
+                  class="font-body text-body-md text-dark-on-surface-variant text-pretty"
+                  data-design-text-token="body-md"
+                >
+                  Saya mengutamakan komunikasi yang jelas, dokumentasi yang
+                  rapi, dan ketelitian dalam memastikan sistem maupun aplikasi
+                  dapat digunakan pengguna tanpa hambatan.
+                </p>
+              </div>
+            </div>
+
+            <!-- Kedua kotak keahlian di tengah -->
+            <div
+              class="w-full max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-gutter-lg pt-gutter-sm"
+            >
+              <div
+                class="rounded-lg bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md"
+              >
+                <div class="flex items-center gap-gutter-sm">
+                  <span
+                    class="material-symbols-outlined text-dark-secondary text-title-lg"
+                    aria-hidden="true"
+                    >code</span
+                  >
+                  <h3
+                    class="font-headline text-title-md text-dark-on-surface"
+                    data-design-text-token="title-md"
+                  >
+                    IT Support &amp; Sistem
+                  </h3>
+                </div>
+                <div class="flex flex-wrap gap-gutter-sm">
+                  <span
+                    data-component-id="chip-suggestion"
+                    data-component-type="chip"
+                    data-component-variant="suggestion"
+                    class="inline-flex items-center px-3 py-1 rounded-full bg-dark-surface-container-high text-dark-secondary border border-dark-outline-variant font-label text-label-sm"
+                    data-design-text-token="label-sm"
+                    >IT Support</span
+                  >
+                  <span
+                    data-component-id="chip-suggestion"
+                    data-component-type="chip"
+                    data-component-variant="suggestion"
+                    class="inline-flex items-center px-3 py-1 rounded-full bg-dark-surface-container-high text-dark-secondary border border-dark-outline-variant font-label text-label-sm"
+                    data-design-text-token="label-sm"
+                    >Troubleshooting</span
+                  >
+                  <span
+                    data-component-id="chip-suggestion"
+                    data-component-type="chip"
+                    data-component-variant="suggestion"
+                    class="inline-flex items-center px-3 py-1 rounded-full bg-dark-surface-container-high text-dark-secondary border border-dark-outline-variant font-label text-label-sm"
+                    data-design-text-token="label-sm"
+                    >Web &amp; Portal Ops</span
+                  >
+                  <span
+                    data-component-id="chip-suggestion"
+                    data-component-type="chip"
+                    data-component-variant="suggestion"
+                    class="inline-flex items-center px-3 py-1 rounded-full bg-dark-surface-container-high text-dark-secondary border border-dark-outline-variant font-label text-label-sm"
+                    data-design-text-token="label-sm"
+                    >User Assistance</span
+                  >
+                  <span
+                    data-component-id="chip-suggestion"
+                    data-component-type="chip"
+                    data-component-variant="suggestion"
+                    class="inline-flex items-center px-3 py-1 rounded-full bg-dark-surface-container-high text-dark-secondary border border-dark-outline-variant font-label text-label-sm"
+                    data-design-text-token="label-sm"
+                    >Technical Docs</span
+                  >
+                  <span
+                    data-component-id="chip-suggestion"
+                    data-component-type="chip"
+                    data-component-variant="suggestion"
+                    class="inline-flex items-center px-3 py-1 rounded-full bg-dark-surface-container-high text-dark-secondary border border-dark-outline-variant font-label text-label-sm"
+                    data-design-text-token="label-sm"
+                    >Incident Reporting</span
+                  >
+                  <span
+                    data-component-id="chip-suggestion"
+                    data-component-type="chip"
+                    data-component-variant="suggestion"
+                    class="inline-flex items-center px-3 py-1 rounded-full bg-dark-surface-container-high text-dark-secondary border border-dark-outline-variant font-label text-label-sm"
+                    data-design-text-token="label-sm"
+                    >SOP &amp; Guides</span
+                  >
+                </div>
+              </div>
+
+              <div
+                class="rounded-lg bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md"
+              >
+                <div class="flex items-center gap-gutter-sm">
+                  <span
+                    class="material-symbols-outlined text-dark-secondary text-title-lg"
+                    aria-hidden="true"
+                    >architecture</span
+                  >
+                  <h3
+                    class="font-headline text-title-md text-dark-on-surface"
+                    data-design-text-token="title-md"
+                  >
+                    UI/UX &amp; Front-End
+                  </h3>
+                </div>
+                <div class="flex flex-wrap gap-gutter-sm">
+                  <span
+                    data-component-id="chip-suggestion"
+                    data-component-type="chip"
+                    data-component-variant="suggestion"
+                    class="inline-flex items-center px-3 py-1 rounded-full bg-dark-surface-container-high text-dark-secondary border border-dark-outline-variant font-label text-label-sm"
+                    data-design-text-token="label-sm"
+                    >Figma &amp; Prototyping</span
+                  >
+                  <span
+                    data-component-id="chip-suggestion"
+                    data-component-type="chip"
+                    data-component-variant="suggestion"
+                    class="inline-flex items-center px-3 py-1 rounded-full bg-dark-surface-container-high text-dark-secondary border border-dark-outline-variant font-label text-label-sm"
+                    data-design-text-token="label-sm"
+                    >HTML</span
+                  >
+                  <span
+                    data-component-id="chip-suggestion"
+                    data-component-type="chip"
+                    data-component-variant="suggestion"
+                    class="inline-flex items-center px-3 py-1 rounded-full bg-dark-surface-container-high text-dark-secondary border border-dark-outline-variant font-label text-label-sm"
+                    data-design-text-token="label-sm"
+                    >CSS &amp; JS</span
+                  >
+                  <span
+                    data-component-id="chip-suggestion"
+                    data-component-type="chip"
+                    data-component-variant="suggestion"
+                    class="inline-flex items-center px-3 py-1 rounded-full bg-dark-surface-container-high text-dark-secondary border border-dark-outline-variant font-label text-label-sm"
+                    data-design-text-token="label-sm"
+                    >Laravel</span
+                  >
+                  <span
+                    data-component-id="chip-suggestion"
+                    data-component-type="chip"
+                    data-component-variant="suggestion"
+                    class="inline-flex items-center px-3 py-1 rounded-full bg-dark-surface-container-high text-dark-secondary border border-dark-outline-variant font-label text-label-sm"
+                    data-design-text-token="label-sm"
+                    >PHP</span
+                  >
+                  <span
+                    data-component-id="chip-suggestion"
+                    data-component-type="chip"
+                    data-component-variant="suggestion"
+                    class="inline-flex items-center px-3 py-1 rounded-full bg-dark-surface-container-high text-dark-secondary border border-dark-outline-variant font-label text-label-sm"
+                    data-design-text-token="label-sm"
+                    >React</span
+                  >
+                  <span
+                    data-component-id="chip-suggestion"
+                    data-component-type="chip"
+                    data-component-variant="suggestion"
+                    class="inline-flex items-center px-3 py-1 rounded-full bg-dark-surface-container-high text-dark-secondary border border-dark-outline-variant font-label text-label-sm"
+                    data-design-text-token="label-sm"
+                    >Responsive UI</span
+                  >
+                  <span
+                    data-component-id="chip-suggestion"
+                    data-component-type="chip"
+                    data-component-variant="suggestion"
+                    class="inline-flex items-center px-3 py-1 rounded-full bg-dark-surface-container-high text-dark-secondary border border-dark-outline-variant font-label text-label-sm"
+                    data-design-text-token="label-sm"
+                    >Wireframing &amp; User Flow</span
+                  >
+                  <span
+                    data-component-id="chip-suggestion"
+                    data-component-type="chip"
+                    data-component-variant="suggestion"
+                    class="inline-flex items-center px-3 py-1 rounded-full bg-dark-surface-container-high text-dark-secondary border border-dark-outline-variant font-label text-label-sm"
+                    data-design-text-token="label-sm"
+                    >Usability Testing</span
+                  >
+                  <span
+                    data-component-id="chip-suggestion"
+                    data-component-type="chip"
+                    data-component-variant="suggestion"
+                    class="inline-flex items-center px-3 py-1 rounded-full bg-dark-surface-container-high text-dark-secondary border border-dark-outline-variant font-label text-label-sm"
+                    data-design-text-token="label-sm"
+                    >CRUD Systems</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Portofolio / Studi Kasus Pilihan -->
+        <section id="proyek" class="border-t border-dark-outline-variant">
+          <div
+            class="max-w-6xl mx-auto px-gutter-lg md:px-gutter-xl py-section-sm md:py-section-lg flex flex-col gap-gutter-xl"
+          >
+            <div
+              class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg"
+            >
+              <div class="flex flex-col gap-gutter-sm">
+                <span
+                  class="font-label text-label-sm text-dark-tertiary uppercase"
+                  data-design-text-token="label-sm"
+                  >Portofolio Pilihan</span
+                >
+                <h2
+                  class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface"
+                  data-design-text-token="headline-lg"
+                >
+                  Studi Kasus Terbaru
+                </h2>
+              </div>
+
+              <!-- Filter Kategori -->
+              <div
+                class="flex flex-wrap items-center gap-gutter-sm"
+                role="group"
+                aria-label="Filter kategori proyek"
+              >
+                <button
+                  data-filter="all"
+                  data-component-id="chip-action"
+                  data-component-type="chip"
+                  data-component-variant="filter"
+                  aria-pressed="true"
+                  type="button"
+                  class="project-filter inline-flex items-center px-4 py-1.5 rounded-full bg-dark-secondary-container text-dark-on-secondary-container border border-dark-secondary transition-colors duration-state-change ease-state-change"
+                >
+                  <span
+                    class="font-label text-label-md"
+                    data-design-text-token="label-md"
+                    >Semua</span
+                  >
+                </button>
+                <button
+                  data-filter="product"
+                  data-component-id="chip-filter-idle"
+                  data-component-type="chip"
+                  data-component-variant="filter"
+                  aria-pressed="false"
+                  type="button"
+                  class="project-filter inline-flex items-center px-4 py-1.5 rounded-full bg-dark-surface-container text-dark-on-surface-variant border border-dark-outline-variant hover:border-dark-secondary hover:text-dark-on-surface transition-colors duration-state-change ease-state-change"
+                >
+                  <span
+                    class="font-label text-label-md"
+                    data-design-text-token="label-md"
+                    >Product Design</span
+                  >
+                </button>
+                <button
+                  data-filter="frontend"
+                  data-component-id="chip-filter-idle"
+                  data-component-type="chip"
+                  data-component-variant="filter"
+                  aria-pressed="false"
+                  type="button"
+                  class="project-filter inline-flex items-center px-4 py-1.5 rounded-full bg-dark-surface-container text-dark-on-surface-variant border border-dark-outline-variant hover:border-dark-secondary hover:text-dark-on-surface transition-colors duration-state-change ease-state-change"
+                >
+                  <span
+                    class="font-label text-label-md"
+                    data-design-text-token="label-md"
+                    >Front-End</span
+                  >
+                </button>
+                <button
+                  data-filter="system"
+                  data-component-id="chip-filter-idle"
+                  data-component-type="chip"
+                  data-component-variant="filter"
+                  aria-pressed="false"
+                  type="button"
+                  class="project-filter inline-flex items-center px-4 py-1.5 rounded-full bg-dark-surface-container text-dark-on-surface-variant border border-dark-outline-variant hover:border-dark-secondary hover:text-dark-on-surface transition-colors duration-state-change ease-state-change"
+                >
+                  <span
+                    class="font-label text-label-md"
+                    data-design-text-token="label-md"
+                    >Design System</span
+                  >
+                </button>
+              </div>
+            </div>
+
+            <!-- Wrapper Slider dengan Tombol Panah di Samping Kiri & Kanan 3 Kartu -->
+            <div class="relative flex items-center">
+              <!-- Tombol Geser Kiri -->
+              <button
+                id="prev-project"
+                type="button"
+                aria-label="Geser proyek ke kiri"
+                class="hidden sm:inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface-container-high/95 text-dark-on-surface border border-dark-outline-variant hover:border-dark-secondary hover:text-dark-secondary transition-colors duration-state-change ease-state-change -ml-gutter-sm md:-ml-5 mr-gutter-sm shrink-0 z-10"
+              >
+                <span
+                  class="material-symbols-outlined text-title-lg"
+                  aria-hidden="true"
+                  >chevron_left</span
+                >
+              </button>
+
+              <!-- Slider Kartu Proyek (Tampil 3 per layar di desktop, total 5 proyek) -->
+              <div
+                id="projects-carousel"
+                class="flex-1 min-w-0 flex gap-gutter-lg overflow-x-auto snap-x snap-mandatory scroll-smooth no-scrollbar items-stretch pb-gutter-xs"
+              >
+                <!-- Proyek 1 -->
+                <article
+                  data-category="product"
+                  data-component-id="card-action"
+                  data-component-type="card"
+                  data-component-variant="action"
+                  class="project-card w-full md:w-[calc((100%-24px)/2)] lg:w-[calc((100%-48px)/3)] shrink-0 snap-start rounded-lg bg-dark-surface-container border border-dark-outline-variant hover:border-dark-secondary transition-colors duration-state-change ease-state-change p-gutter-md flex flex-col gap-gutter-md"
+                >
+                  <img
+                    src="https://lh3.googleusercontent.com/aida/ALJJyrCkau-IDXfE8ENRZ3P9hwChr6-U61jgTRU4SCDcN93ZD5lBEZWsY7qugMlJfuPGMzr-Y7KKpF-CFJyk1L3GJaUPXi9UPsHGyBUqG6Pafghc22IKKWWoXJ4UJlXSpLmlVkLsGrNZae7FA5JxCxhCNfCREZuEcIStNqy_I-zGL6OJx6c0JL5CYyvCTc6GikpPtDYw276KNqADKB5qdGsvmQI0-B3bT6oENMKmV_v2Y7-_KovNwLlZbcmMpyQ"
+                    alt="Antarmuka Aplikasi Perbankan Nusantara"
+                    class="w-full aspect-video object-cover rounded-md"
+                  />
+                  <div class="px-gutter-xs flex-1 flex flex-col gap-gutter-sm">
+                    <header class="flex flex-col gap-gutter-xs">
+                      <span
+                        class="font-label text-label-sm text-dark-tertiary"
+                        data-design-text-token="label-sm"
+                        >Lead Product Designer · 2025</span
+                      >
+                      <h3
+                        class="font-headline text-title-lg text-dark-on-surface"
+                        data-design-text-token="title-lg"
+                      >
+                        Aplikasi Perbankan Nusantara
+                      </h3>
+                    </header>
+                    <p
+                      class="font-body text-body-md text-dark-on-surface-variant text-pretty"
+                      data-design-text-token="body-md"
+                    >
+                      Merancang ulang alur transfer dana dan ringkasan tabungan
+                      harian bagi lebih dari 1,2 juta nasabah aktif bulanan.
+                    </p>
+                  </div>
+                  <footer
+                    class="px-gutter-xs pt-gutter-xs flex flex-wrap items-center gap-gutter-sm"
+                  >
+                    <span
+                      class="px-3 py-1 rounded-full bg-dark-surface-container-high text-dark-secondary font-label text-label-sm"
+                      data-design-text-token="label-sm"
+                      >Product Design</span
+                    >
+                    <span
+                      class="px-3 py-1 rounded-full bg-dark-surface-container-high text-dark-on-surface-variant font-label text-label-sm"
+                      data-design-text-token="label-sm"
+                      >Mobile App</span
+                    >
+                  </footer>
+                </article>
+
+                <!-- Proyek 2 -->
+                <article
+                  data-category="frontend"
+                  data-component-id="card-action"
+                  data-component-type="card"
+                  data-component-variant="action"
+                  class="project-card w-full md:w-[calc((100%-24px)/2)] lg:w-[calc((100%-48px)/3)] shrink-0 snap-start rounded-lg bg-dark-surface-container border border-dark-outline-variant hover:border-dark-secondary transition-colors duration-state-change ease-state-change p-gutter-md flex flex-col gap-gutter-md"
+                >
+                  <img
+                    src="https://lh3.googleusercontent.com/aida/ALJJyrAqBVbaQe0TZmcLDB29LHmVmN4ti36bW0Nz54e6dJxwxOAip4OYIumuiPGlTsaFbveTDoHmqBFCmVlTHiQVFlHRLb5sLKHjhkb978eziEgcewK9XYlIIjb-LqxoHgR7N5D63AaHMwLKxpLfo-8kSNXinFwnXBEz35XJBCV4hJ0LhxLlLzngdtoSVu4VFVsoNeZ1K6hAiL5CZS3nEcu3IUrTgOCBiYNy9aywrJgaVWalNIWrOxif1D-_SLGF_w"
+                    alt="Dasbor Analitik Armada Kargo"
+                    class="w-full aspect-video object-cover rounded-md"
+                  />
+                  <div class="px-gutter-xs flex-1 flex flex-col gap-gutter-sm">
+                    <header class="flex flex-col gap-gutter-xs">
+                      <span
+                        class="font-label text-label-sm text-dark-tertiary"
+                        data-design-text-token="label-sm"
+                        >UI/UX &amp; Front-End · 2024</span
+                      >
+                      <h3
+                        class="font-headline text-title-lg text-dark-on-surface"
+                        data-design-text-token="title-lg"
+                      >
+                        Dasbor Analitik Armada Kargo
+                      </h3>
+                    </header>
+                    <p
+                      class="font-body text-body-md text-dark-on-surface-variant text-pretty"
+                      data-design-text-token="body-md"
+                    >
+                      Menyatukan pemantauan rute pengiriman real-time agar
+                      operator logistik mendeteksi keterlambatan lebih cepat.
+                    </p>
+                  </div>
+                  <footer
+                    class="px-gutter-xs pt-gutter-xs flex flex-wrap items-center gap-gutter-sm"
+                  >
+                    <span
+                      class="px-3 py-1 rounded-full bg-dark-surface-container-high text-dark-secondary font-label text-label-sm"
+                      data-design-text-token="label-sm"
+                      >Front-End</span
+                    >
+                    <span
+                      class="px-3 py-1 rounded-full bg-dark-surface-container-high text-dark-on-surface-variant font-label text-label-sm"
+                      data-design-text-token="label-sm"
+                      >Web App</span
+                    >
+                  </footer>
+                </article>
+
+                <!-- Proyek 3 -->
+                <article
+                  data-category="system"
+                  data-component-id="card-action"
+                  data-component-type="card"
+                  data-component-variant="action"
+                  class="project-card w-full md:w-[calc((100%-24px)/2)] lg:w-[calc((100%-48px)/3)] shrink-0 snap-start rounded-lg bg-dark-surface-container border border-dark-outline-variant hover:border-dark-secondary transition-colors duration-state-change ease-state-change p-gutter-md flex flex-col gap-gutter-md"
+                >
+                  <img
+                    src="https://lh3.googleusercontent.com/aida/ALJJyrBxG86akXL2w31h5LZD9jAgPsdT3urW-cbL-wJV77cVcFk01DcVGYlvM855Ug4-5YWQARiRlcPP7s7c96vXcK3oSYx9eo9-rXmL42PvnDwoFyuLWWFYTVojyVvkz3n9DvZMGDiFGTKeYAakTI_jePE5MWg_2cPId26b_UhQlRtXYLCJf9WdF8QwMyNCVX_UJiQDk8lssMSdON0pkKx3YMGmDksF4ZFR-kWo538wBUfW1mTMxsE6qwMn3JG3fdylm1I"
+                    alt="Dokumentasi Sistem Desain Aksara UI"
+                    class="w-full aspect-video object-cover rounded-md"
+                  />
+                  <div class="px-gutter-xs flex-1 flex flex-col gap-gutter-sm">
+                    <header class="flex flex-col gap-gutter-xs">
+                      <span
+                        class="font-label text-label-sm text-dark-tertiary"
+                        data-design-text-token="label-sm"
+                        >Design Systems Lead · 2024</span
+                      >
+                      <h3
+                        class="font-headline text-title-lg text-dark-on-surface"
+                        data-design-text-token="title-lg"
+                      >
+                        Sistem Desain Aksara UI
+                      </h3>
+                    </header>
+                    <p
+                      class="font-body text-body-md text-dark-on-surface-variant text-pretty"
+                      data-design-text-token="body-md"
+                    >
+                      Membangun pustaka token dan komponen terpadu lintas empat
+                      skuad produk yang mempercepat proses rilis fitur.
+                    </p>
+                  </div>
+                  <footer
+                    class="px-gutter-xs pt-gutter-xs flex flex-wrap items-center gap-gutter-sm"
+                  >
+                    <span
+                      class="px-3 py-1 rounded-full bg-dark-surface-container-high text-dark-secondary font-label text-label-sm"
+                      data-design-text-token="label-sm"
+                      >Design System</span
+                    >
+                    <span
+                      class="px-3 py-1 rounded-full bg-dark-surface-container-high text-dark-on-surface-variant font-label text-label-sm"
+                      data-design-text-token="label-sm"
+                      >Figma &amp; React</span
+                    >
+                  </footer>
+                </article>
+
+                <!-- Proyek 4 -->
+                <article
+                  data-category="product"
+                  data-component-id="card-action"
+                  data-component-type="card"
+                  data-component-variant="action"
+                  class="project-card w-full md:w-[calc((100%-24px)/2)] lg:w-[calc((100%-48px)/3)] shrink-0 snap-start rounded-lg bg-dark-surface-container border border-dark-outline-variant hover:border-dark-secondary transition-colors duration-state-change ease-state-change p-gutter-md flex flex-col gap-gutter-md"
+                >
+                  <img
+                    src="https://lh3.googleusercontent.com/aida/ALJJyrCkau-IDXfE8ENRZ3P9hwChr6-U61jgTRU4SCDcN93ZD5lBEZWsY7qugMlJfuPGMzr-Y7KKpF-CFJyk1L3GJaUPXi9UPsHGyBUqG6Pafghc22IKKWWoXJ4UJlXSpLmlVkLsGrNZae7FA5JxCxhCNfCREZuEcIStNqy_I-zGL6OJx6c0JL5CYyvCTc6GikpPtDYw276KNqADKB5qdGsvmQI0-B3bT6oENMKmV_v2Y7-_KovNwLlZbcmMpyQ"
+                    alt="Aplikasi Mobile Absensi Staf & Guru"
+                    class="w-full aspect-video object-cover rounded-md"
+                  />
+                  <div class="px-gutter-xs flex-1 flex flex-col gap-gutter-sm">
+                    <header class="flex flex-col gap-gutter-xs">
+                      <span
+                        class="font-label text-label-sm text-dark-tertiary"
+                        data-design-text-token="label-sm"
+                        >UI/UX Designer · 2025</span
+                      >
+                      <h3
+                        class="font-headline text-title-lg text-dark-on-surface"
+                        data-design-text-token="title-lg"
+                      >
+                        Aplikasi Mobile Absensi Guru &amp; Staf
+                      </h3>
+                    </header>
+                    <p
+                      class="font-body text-body-md text-dark-on-surface-variant text-pretty"
+                      data-design-text-token="body-md"
+                    >
+                      Perancangan alur kehadiran harian, rekap izin, dan
+                      validasi lokasi dengan pendekatan Design Thinking.
+                    </p>
+                  </div>
+                  <footer
+                    class="px-gutter-xs pt-gutter-xs flex flex-wrap items-center gap-gutter-sm"
+                  >
+                    <span
+                      class="px-3 py-1 rounded-full bg-dark-surface-container-high text-dark-secondary font-label text-label-sm"
+                      data-design-text-token="label-sm"
+                      >Product Design</span
+                    >
+                    <span
+                      class="px-3 py-1 rounded-full bg-dark-surface-container-high text-dark-on-surface-variant font-label text-label-sm"
+                      data-design-text-token="label-sm"
+                      >Figma</span
+                    >
+                  </footer>
+                </article>
+
+                <!-- Proyek 5 -->
+                <article
+                  data-category="frontend"
+                  data-component-id="card-action"
+                  data-component-type="card"
+                  data-component-variant="action"
+                  class="project-card w-full md:w-[calc((100%-24px)/2)] lg:w-[calc((100%-48px)/3)] shrink-0 snap-start rounded-lg bg-dark-surface-container border border-dark-outline-variant hover:border-dark-secondary transition-colors duration-state-change ease-state-change p-gutter-md flex flex-col gap-gutter-md"
+                >
+                  <img
+                    src="https://lh3.googleusercontent.com/aida/ALJJyrAqBVbaQe0TZmcLDB29LHmVmN4ti36bW0Nz54e6dJxwxOAip4OYIumuiPGlTsaFbveTDoHmqBFCmVlTHiQVFlHRLb5sLKHjhkb978eziEgcewK9XYlIIjb-LqxoHgR7N5D63AaHMwLKxpLfo-8kSNXinFwnXBEz35XJBCV4hJ0LhxLlLzngdtoSVu4VFVsoNeZ1K6hAiL5CZS3nEcu3IUrTgOCBiYNy9aywrJgaVWalNIWrOxif1D-_SLGF_w"
+                    alt="Antarmuka Sistem Ujian Daring"
+                    class="w-full aspect-video object-cover rounded-md"
+                  />
+                  <div class="px-gutter-xs flex-1 flex flex-col gap-gutter-sm">
+                    <header class="flex flex-col gap-gutter-xs">
+                      <span
+                        class="font-label text-label-sm text-dark-tertiary"
+                        data-design-text-token="label-sm"
+                        >Front-End Developer · 2025</span
+                      >
+                      <h3
+                        class="font-headline text-title-lg text-dark-on-surface"
+                        data-design-text-token="title-lg"
+                      >
+                        Portal &amp; Sistem Ujian Daring
+                      </h3>
+                    </header>
+                    <p
+                      class="font-body text-body-md text-dark-on-surface-variant text-pretty"
+                      data-design-text-token="body-md"
+                    >
+                      Pengembangan antarmuka responsif berbasis HTML, CSS, dan
+                      JavaScript yang ringan serta mudah diakses siswa.
+                    </p>
+                  </div>
+                  <footer
+                    class="px-gutter-xs pt-gutter-xs flex flex-wrap items-center gap-gutter-sm"
+                  >
+                    <span
+                      class="px-3 py-1 rounded-full bg-dark-surface-container-high text-dark-secondary font-label text-label-sm"
+                      data-design-text-token="label-sm"
+                      >Front-End</span
+                    >
+                    <span
+                      class="px-3 py-1 rounded-full bg-dark-surface-container-high text-dark-on-surface-variant font-label text-label-sm"
+                      data-design-text-token="label-sm"
+                      >HTML &amp; JS</span
+                    >
+                  </footer>
+                </article>
+              </div>
+
+              <!-- Tombol Geser Kanan -->
+              <button
+                id="next-project"
+                type="button"
+                aria-label="Geser proyek ke kanan"
+                class="hidden sm:inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface-container-high/95 text-dark-on-surface border border-dark-outline-variant hover:border-dark-secondary hover:text-dark-secondary transition-colors duration-state-change ease-state-change ml-gutter-sm -mr-gutter-sm md:-mr-5 shrink-0 z-10"
+              >
+                <span
+                  class="material-symbols-outlined text-title-lg"
+                  aria-hidden="true"
+                  >chevron_right</span
+                >
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Pengalaman, Pendidikan & Sertifikasi -->
+        <section
+          id="pengalaman"
+          class="border-t border-dark-outline-variant bg-dark-surface-container-low"
+        >
+          <div
+            class="max-w-6xl mx-auto px-gutter-lg md:px-gutter-xl py-section-sm md:py-section-lg flex flex-col gap-gutter-xl"
+          >
+            <div class="flex flex-col gap-gutter-sm">
+              <span
+                class="font-label text-label-sm text-dark-tertiary uppercase"
+                data-design-text-token="label-sm"
+                >Rekam Jejak</span
+              >
+              <h2
+                class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface"
+                data-design-text-token="headline-lg"
+              >
+                Pendidikan &amp; Pengalaman
+              </h2>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-xl">
+              <!-- Pendidikan -->
+              <div class="flex flex-col gap-gutter-md">
+                <div
+                  class="flex items-center gap-gutter-sm pb-gutter-xs border-b border-dark-outline-variant"
+                >
+                  <span
+                    class="material-symbols-outlined text-dark-secondary text-title-lg"
+                    aria-hidden="true"
+                    >school</span
+                  >
+                  <h3
+                    class="font-headline text-title-lg text-dark-on-surface"
+                    data-design-text-token="title-lg"
+                  >
+                    Pendidikan
+                  </h3>
+                </div>
+
+                <div class="flex flex-col gap-gutter-md">
+                  <article
+                    class="rounded-lg bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-xs"
+                  >
+                    <div
+                      class="flex flex-wrap items-baseline justify-between gap-gutter-sm"
+                    >
+                      <h4
+                        class="font-headline text-title-md text-dark-on-surface"
+                        data-design-text-token="title-md"
+                      >
+                        S1 Teknik Informatika
+                      </h4>
+                      <span
+                        class="font-label text-label-sm text-dark-tertiary tabular-nums"
+                        data-design-text-token="label-sm"
+                        >2022 — 2026</span
+                      >
+                    </div>
+                    <p
+                      class="font-label text-label-md text-dark-secondary"
+                      data-design-text-token="label-md"
+                    >
+                      Universitas Pasundan
+                    </p>
+                    <p
+                      class="font-body text-body-md text-dark-on-surface-variant pt-gutter-xs"
+                      data-design-text-token="body-md"
+                    >
+                      Mendalami pemrograman, basis data, jaringan komputer,
+                      analisis sistem, dan rekayasa perangkat lunak secara
+                      menyeluruh.
+                    </p>
+                  </article>
+
+                  <article
+                    class="rounded-lg bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-xs"
+                  >
+                    <div
+                      class="flex flex-wrap items-baseline justify-between gap-gutter-sm"
+                    >
+                      <h4
+                        class="font-headline text-title-md text-dark-on-surface"
+                        data-design-text-token="title-md"
+                      >
+                        SMP — SMA
+                      </h4>
+                      <span
+                        class="font-label text-label-sm text-dark-tertiary tabular-nums"
+                        data-design-text-token="label-sm"
+                        >2016 - 2022</span
+                      >
+                    </div>
+                    <p
+                      class="font-label text-label-md text-dark-secondary"
+                      data-design-text-token="label-md"
+                    >
+                      Rafah Islamic Boarding School
+                    </p>
+                    <p
+                      class="font-body text-body-md text-dark-on-surface-variant pt-gutter-xs"
+                      data-design-text-token="body-md"
+                    >
+                      Menempuh pendidikan menengah pertama dan atas berbasis
+                      asrama yang membentuk kedisiplinan, kemandirian, dan
+                      tanggung jawab.
+                    </p>
+                  </article>
+                </div>
+              </div>
+
+              <!-- Pengalaman Kerja -->
+              <div class="flex flex-col gap-gutter-md">
+                <div
+                  class="flex items-center gap-gutter-sm pb-gutter-xs border-b border-dark-outline-variant"
+                >
+                  <span
+                    class="material-symbols-outlined text-dark-secondary text-title-lg"
+                    aria-hidden="true"
+                    >work_outline</span
+                  >
+                  <h3
+                    class="font-headline text-title-lg text-dark-on-surface"
+                    data-design-text-token="title-lg"
+                  >
+                    Pengalaman Kerja
+                  </h3>
+                </div>
+
+                <div class="flex flex-col gap-gutter-md">
+                  <article
+                    class="rounded-lg bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-xs"
+                  >
+                    <div
+                      class="flex flex-wrap items-baseline justify-between gap-gutter-sm"
+                    >
+                      <h4
+                        class="font-headline text-title-md text-dark-on-surface"
+                        data-design-text-token="title-md"
+                      >
+                        App Designer
+                      </h4>
+                      <span
+                        class="font-label text-label-sm text-dark-tertiary tabular-nums"
+                        data-design-text-token="label-sm"
+                        >2025</span
+                      >
+                    </div>
+                    <p
+                      class="font-label text-label-md text-dark-secondary"
+                      data-design-text-token="label-md"
+                    >
+                      SIT AR RAHMAH - DEPOK
+                    </p>
+                    <p
+                      class="font-body text-body-md text-dark-on-surface-variant pt-gutter-xs"
+                      data-design-text-token="body-md"
+                    >
+                      Merancang alur aplikasi mulai dari riset pengguna,
+                      wireframing, dan prototyping interaktif hingga divalidasi
+                      melalui usability testing.
+                    </p>
+                  </article>
+
+                  <article
+                    class="rounded-lg bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-xs"
+                  >
+                    <div
+                      class="flex flex-wrap items-baseline justify-between gap-gutter-sm"
+                    >
+                      <h4
+                        class="font-headline text-title-md text-dark-on-surface"
+                        data-design-text-token="title-md"
+                      >
+                        Junior IT Support
+                      </h4>
+                      <span
+                        class="font-label text-label-sm text-dark-tertiary tabular-nums"
+                        data-design-text-token="label-sm"
+                        >2024</span
+                      >
+                    </div>
+                    <p
+                      class="font-label text-label-md text-dark-secondary"
+                      data-design-text-token="label-md"
+                    >
+                      Midascom SDN BHD - Malaysia
+                    </p>
+                    <p
+                      class="font-body text-body-md text-dark-on-surface-variant pt-gutter-xs"
+                      data-design-text-token="body-md"
+                    >
+                      Membantu pemeliharaan perangkat dan layanan TI,
+                      penyelesaian kendala pengguna, serta penyempurnaan
+                      antarmuka portal internal.
+                    </p>
+                  </article>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Sertifikat -->
+        <section id="sertifikat" class="border-t border-dark-outline-variant">
+          <div
+            class="max-w-6xl mx-auto px-gutter-lg md:px-gutter-xl py-section-sm md:py-section-lg flex flex-col gap-gutter-xl"
+          >
+            <div
+              class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md"
+            >
+              <div class="flex flex-col gap-gutter-sm">
+                <span
+                  class="font-label text-label-sm text-dark-tertiary uppercase"
+                  data-design-text-token="label-sm"
+                  >Lisensi &amp; Kredensial</span
+                >
+                <h2
+                  class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface"
+                  data-design-text-token="headline-lg"
+                >
+                  Sertifikat &amp; Pelatihan
+                </h2>
+              </div>
+              <p
+                class="font-body text-body-md text-dark-on-surface-variant max-w-md"
+                data-design-text-token="body-md"
+              >
+              </p>
+            </div>
+
+            <!-- Grid 2 di atas, 2 di bawah -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+              <!-- Kotak 1 (Atas Kiri): Pelatihan Java -->
+              <article
+                class="rounded-lg bg-dark-surface-container border border-dark-outline-variant hover:border-dark-secondary transition-colors duration-state-change ease-state-change p-gutter-lg flex flex-col justify-between gap-gutter-md"
+              >
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span
+                      class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-dark-surface-container-high border border-dark-outline-variant text-dark-secondary"
+                    >
+                      <span
+                        class="material-symbols-outlined text-title-lg"
+                        aria-hidden="true"
+                        >terminal</span
+                      >
+                    </span>
+                    <span
+                      class="px-3 py-1 rounded-full bg-dark-surface-container-high text-dark-tertiary font-label text-label-sm tabular-nums"
+                      data-design-text-token="label-sm"
+                      >2023</span
+                    >
+                  </div>
+                  <h3
+                    class="font-headline text-title-lg text-dark-on-surface pt-gutter-xs"
+                    data-design-text-token="title-lg"
+                  >
+                    Pelatihan Java
+                  </h3>
+                  <p
+                    class="font-label text-label-md text-dark-secondary"
+                    data-design-text-token="label-md"
+                  >
+                    Sololearn
+                  </p>
+                  <p
+                    class="font-body text-body-md text-dark-on-surface-variant pt-gutter-xs"
+                    data-design-text-token="body-md"
+                  >
+                    Penyelesaian kursus pengenalan Java melalui pemahaman teori dan praktik dasar pemrograman, logika alur program, serta konsep berorientasi objek.
+                  </p>
+                </div>
+                <div
+                  class="pt-gutter-sm border-t border-dark-outline-variant flex items-center justify-between gap-gutter-sm"
+                >
+                  <span
+                    class="font-label text-label-sm text-dark-on-surface-variant"
+                    data-design-text-token="label-sm"
+                    >Terverifikasi</span
+                  >
+                  <button
+                    type="button"
+                    data-cert-title="Introduction to Java"
+                    data-cert-issuer="Sololearn · 21 Juni 2023 (CC-SUFBODZC)"
+                    data-cert-desc="Sertifikat kursus Introduction to Java dari Sololearn yang mencerminkan pemahaman teori dan praktik dasar bahasa Java, mulai dari penulisan kode, kontrol alur, hingga fondasi pemrograman berorientasi objek."
+                    data-cert-img="images/Java.jpg"
+                    class="open-cert-modal inline-flex items-center gap-gutter-xs font-label text-label-md text-dark-secondary hover:underline"
+                  >
+                    <span>Lihat Detail</span>
+                    <span
+                      class="material-symbols-outlined text-title-md"
+                      aria-hidden="true"
+                      >arrow_outward</span
+                    >
+                  </button>
+                </div>
+              </article>
+
+              <!-- Kotak 2 (Atas Kanan): IT Support Internship -->
+              <article
+                class="rounded-lg bg-dark-surface-container border border-dark-outline-variant hover:border-dark-secondary transition-colors duration-state-change ease-state-change p-gutter-lg flex flex-col justify-between gap-gutter-md"
+              >
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span
+                      class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-dark-surface-container-high border border-dark-outline-variant text-dark-secondary"
+                    >
+                      <span
+                        class="material-symbols-outlined text-title-lg"
+                        aria-hidden="true"
+                        >workspace_premium</span
+                      >
+                    </span>
+                    <span
+                      class="px-3 py-1 rounded-full bg-dark-surface-container-high text-dark-tertiary font-label text-label-sm tabular-nums"
+                      data-design-text-token="label-sm"
+                      >2024</span
+                    >
+                  </div>
+                  <h3
+                    class="font-headline text-title-lg text-dark-on-surface pt-gutter-xs"
+                    data-design-text-token="title-lg"
+                  >
+                    IT Support Internship
+                  </h3>
+                  <p
+                    class="font-label text-label-md text-dark-secondary"
+                    data-design-text-token="label-md"
+                  >
+                    Midascom Network · Malaysia
+                  </p>
+                  <p
+                    class="font-body text-body-md text-dark-on-surface-variant pt-gutter-xs"
+                    data-design-text-token="body-md"
+                  >
+                    Sertifikat penyelesaian magang internasional pada tim IT
+                    Support dan perancangan ulang portal web internal.
+                  </p>
+                </div>
+                <div
+                  class="pt-gutter-sm border-t border-dark-outline-variant flex items-center justify-between gap-gutter-sm"
+                >
+                  <span
+                    class="font-label text-label-sm text-dark-on-surface-variant"
+                    data-design-text-token="label-sm"
+                    >Terverifikasi</span
+                  >
+                  <button
+                    type="button"
+                    data-cert-title="IT Support &amp; Web Portal Internship"
+                    data-cert-issuer="Midascom Network · Malaysia"
+                    data-cert-desc="Sertifikat penyelesaian magang internasional pada tim IT Support dan perancangan ulang portal web internal."
+                    data-cert-img="images/internship.jpg"
+                    class="open-cert-modal inline-flex items-center gap-gutter-xs font-label text-label-md text-dark-secondary hover:underline"
+                  >
+                    <span>Lihat Detail</span>
+                    <span
+                      class="material-symbols-outlined text-title-md"
+                      aria-hidden="true"
+                      >arrow_outward</span
+                    >
+                  </button>
+                </div>
+              </article>
+
+              <!-- Kotak 3 (Bawah Kiri): Pelatihan Dasar Pemrograman -->
+              <article
+                class="rounded-lg bg-dark-surface-container border border-dark-outline-variant hover:border-dark-secondary transition-colors duration-state-change ease-state-change p-gutter-lg flex flex-col justify-between gap-gutter-md"
+              >
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span
+                      class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-dark-surface-container-high border border-dark-outline-variant text-dark-secondary"
+                    >
+                      <span
+                        class="material-symbols-outlined text-title-lg"
+                        aria-hidden="true"
+                        >verified</span
+                      >
+                    </span>
+                    <span
+                      class="px-3 py-1 rounded-full bg-dark-surface-container-high text-dark-tertiary font-label text-label-sm tabular-nums"
+                      data-design-text-token="label-sm"
+                      >2024</span
+                    >
+                  </div>
+                  <h3
+                    class="font-headline text-title-lg text-dark-on-surface pt-gutter-xs"
+                    data-design-text-token="title-lg"
+                  >
+                    Pelatihan Dasar Pemrograman
+                  </h3>
+                  <p
+                    class="font-label text-label-md text-dark-secondary"
+                    data-design-text-token="label-md"
+                  >
+                    Dicoding
+                  </p>
+                  <p
+                    class="font-body text-body-md text-dark-on-surface-variant pt-gutter-xs"
+                    data-design-text-token="body-md"
+                  >
+                    Pembelajaran fondasi pemrograman, logika komputasional, alur kerja pengembangan perangkat lunak, serta praktik menulis kode yang terstruktur.
+                  </p>
+                </div>
+                <div
+                  class="pt-gutter-sm border-t border-dark-outline-variant flex items-center justify-between gap-gutter-sm"
+                >
+                  <span
+                    class="font-label text-label-sm text-dark-on-surface-variant"
+                    data-design-text-token="label-sm"
+                    >Terverifikasi</span
+                  >
+                  <button
+                    type="button"
+                    data-cert-title="Pelatihan Dasar Pemrograman"
+                    data-cert-issuer="Dicoding"
+                    data-cert-desc="Pembelajaran fondasi pemrograman, logika komputasional, alur kerja pengembangan perangkat lunak, serta praktik menulis kode yang terstruktur."
+                    data-cert-img="images/pemrograman.jpg"
+                    class="open-cert-modal inline-flex items-center gap-gutter-xs font-label text-label-md text-dark-secondary hover:underline"
+                  >
+                    <span>Lihat Detail</span>
+                    <span
+                      class="material-symbols-outlined text-title-md"
+                      aria-hidden="true"
+                      >arrow_outward</span
+                    >
+                  </button>
+                </div>
+              </article>
+
+              <!-- Kotak 4 (Bawah Kanan): Kompetisi Nasional UI/UX Design — Pekan IT -->
+              <article
+                class="rounded-lg bg-dark-surface-container border border-dark-outline-variant hover:border-dark-secondary transition-colors duration-state-change ease-state-change p-gutter-lg flex flex-col justify-between gap-gutter-md"
+              >
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span
+                      class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-dark-surface-container-high border border-dark-outline-variant text-dark-secondary"
+                    >
+                      <span
+                        class="material-symbols-outlined text-title-lg"
+                        aria-hidden="true"
+                        >emoji_events</span
+                      >
+                    </span>
+                    <span
+                      class="px-3 py-1 rounded-full bg-dark-surface-container-high text-dark-tertiary font-label text-label-sm tabular-nums"
+                      data-design-text-token="label-sm"
+                      >2025</span
+                    >
+                  </div>
+                  <h3
+                    class="font-headline text-title-lg text-dark-on-surface pt-gutter-xs"
+                    data-design-text-token="title-lg"
+                  >
+                    Kompetisi Nasional UI/UX Design — Pekan IT
+                  </h3>
+                  <p
+                    class="font-label text-label-md text-dark-secondary"
+                    data-design-text-token="label-md"
+                  >
+                    Universitas Singaperbangsa Karawang
+                  </p>
+                  <p
+                    class="font-body text-body-md text-dark-on-surface-variant pt-gutter-xs"
+                    data-design-text-token="body-md"
+                  >
+                    Partisipasi kompetisi desain UI/UX tingkat nasional dengan
+                    studi kasus perancangan situs warisan budaya.
+                  </p>
+                </div>
+                <div
+                  class="pt-gutter-sm border-t border-dark-outline-variant flex items-center justify-between gap-gutter-sm"
+                >
+                  <span
+                    class="font-label text-label-sm text-dark-on-surface-variant"
+                    data-design-text-token="label-sm"
+                    >Nasional</span
+                  >
+                  <button
+                    type="button"
+                    data-cert-title="Kompetisi Nasional UI/UX Design — Pekan IT"
+                    data-cert-issuer="Universitas Singaperbangsa Karawang"
+                    data-cert-desc="Partisipasi kompetisi desain UI/UX tingkat nasional dengan studi kasus perancangan situs warisan budaya."
+                    data-cert-img="images/PEKAN IT.jpg"
+                    class="open-cert-modal inline-flex items-center gap-gutter-xs font-label text-label-md text-dark-secondary hover:underline"
+                  >
+                    <span>Lihat Detail</span>
+                    <span
+                      class="material-symbols-outlined text-title-md"
+                      aria-hidden="true"
+                      >arrow_outward</span
+                    >
+                  </button>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Modal Detail Sertifikat -->
+      <div
+        id="cert-modal"
+        class="hidden fixed inset-0 z-50 bg-dark-surface-container-lowest/80 backdrop-blur-sm p-gutter-lg flex items-center justify-center"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="cert-modal-title"
+      >
+        <div
+          class="w-full max-w-lg rounded-xl bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md"
+        >
+          <div class="flex items-start justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span
+                id="cert-modal-issuer"
+                class="font-label text-label-sm text-dark-tertiary"
+              ></span>
+              <h3
+                id="cert-modal-title"
+                class="font-headline text-title-lg text-dark-on-surface"
+              ></h3>
+            </div>
+            <button
+              id="close-cert-modal"
+              type="button"
+              aria-label="Tutup detail sertifikat"
+              class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant hover:border-dark-secondary hover:text-dark-secondary transition-colors"
+            >
+              <span
+                class="material-symbols-outlined text-title-md"
+                aria-hidden="true"
+                >close</span
+              >
+            </button>
+          </div>
+
+          <div
+            id="cert-modal-img-wrap"
+            class="hidden rounded-lg overflow-hidden border border-dark-outline-variant bg-dark-surface-container-low"
+          >
+            <img
+              id="cert-modal-img"
+              src=""
+              alt="Pratinjau gambar sertifikat"
+              class="w-full max-h-72 object-contain"
+            />
+          </div>
+
+          <p
+            id="cert-modal-desc"
+            class="font-body text-body-md text-dark-on-surface-variant"
+          ></p>
+
+          <div class="pt-gutter-sm flex justify-end">
+            <button
+              id="close-cert-modal-btn"
+              type="button"
+              class="px-5 py-2.5 rounded-md bg-dark-secondary text-dark-on-secondary font-label text-label-lg hover:bg-dark-on-secondary-container transition-colors"
+            >
+              Tutup
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <footer
+        id="kontak"
+        class="border-t border-dark-outline-variant bg-dark-surface-container-lowest"
+      >
+        <div
+          class="max-w-6xl mx-auto px-gutter-lg md:px-gutter-xl py-section-sm flex flex-col gap-gutter-xl"
+        >
+          <div
+            class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-lg"
+          >
+            <div class="flex flex-col gap-gutter-xs">
+              <h2
+                class="font-headline text-headline-md text-dark-on-surface"
+                data-design-text-token="headline-md"
+              >
+                Tertarik bekerjasama?
+              </h2>
+              <p
+                class="font-body text-body-md text-dark-on-surface-variant"
+                data-design-text-token="body-md"
+              >
+                Silakan kirim pesan melalui surel untuk diskusi proyek atau
+                peluang kerja sama.
+              </p>
+            </div>
+
+            <a
+              href="mailto:kholishkamil54@gmail.com"
+              data-component-id="button-with-icon"
+              data-component-type="button"
+              data-component-variant="with-icon"
+              class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded-md bg-dark-secondary text-dark-on-secondary hover:bg-dark-on-secondary-container transition-colors duration-state-change ease-state-change self-start md:self-auto"
+            >
+              <span
+                class="material-symbols-outlined text-title-md"
+                aria-hidden="true"
+                >mail</span
+              >
+              <span
+                class="font-label text-label-lg"
+                data-design-text-token="label-lg"
+                >kholishkamil54@gmail.com</span
+              >
+            </a>
+          </div>
+
+          <div
+            class="pt-gutter-lg border-t border-dark-outline-variant flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md"
+          >
+            <p
+              class="font-label text-label-md text-dark-on-surface-variant"
+              data-design-text-token="label-md"
+            >
+              © 2026 Muhammad Kholish Kamil. Seluruh hak cipta dilindungi.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-lg">
+              <a
+                href="https://www.linkedin.com/in/muhammad-kholish-kamil/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="font-label text-label-md text-dark-on-surface-variant hover:text-dark-secondary transition-colors duration-state-change ease-state-change"
+                data-design-text-token="label-md"
+                >LinkedIn</a
+              >
+              <a
+                href="https://github.com/kamil026"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="font-label text-label-md text-dark-on-surface-variant hover:text-dark-secondary transition-colors duration-state-change ease-state-change"
+                data-design-text-token="label-md"
+                >GitHub</a
+              >
+              <a
+                href="https://www.instagram.com/_kholishkamil_?bqrl=MThxc2hlNG1veHkzZg%3D%3D&amp;utm_source=qr"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="font-label text-label-md text-dark-on-surface-variant hover:text-dark-secondary transition-colors duration-state-change ease-state-change"
+                data-design-text-token="label-md"
+                >Instagram</a
+              >
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script>
+      (function () {
+        var toggle = document.getElementById("mobile-menu-toggle");
+        var menu = document.getElementById("mobile-menu");
+        if (toggle && menu) {
+          toggle.addEventListener("click", function () {
+            var isHidden = menu.classList.contains("hidden");
+            menu.classList.toggle("hidden");
+            toggle.setAttribute("aria-expanded", isHidden ? "true" : "false");
+          });
+          var links = menu.querySelectorAll(".mobile-nav-link");
+          for (var i = 0; i < links.length; i++) {
+            links[i].addEventListener("click", function () {
+              menu.classList.add("hidden");
+              toggle.setAttribute("aria-expanded", "false");
+            });
+          }
+        }
+
+        var carousel = document.getElementById("projects-carousel");
+        var prevBtn = document.getElementById("prev-project");
+        var nextBtn = document.getElementById("next-project");
+        var filterButtons = document.querySelectorAll(".project-filter");
+        var cards = document.querySelectorAll(".project-card");
+
+        function getStepWidth() {
+          if (!carousel) return 320;
+          var visibleCard = carousel.querySelector(
+            ".project-card:not(.hidden)"
+          );
+          if (!visibleCard) return carousel.clientWidth;
+          var gap = 24;
+          return visibleCard.getBoundingClientRect().width + gap;
+        }
+
+        function getMaxScrollLeft() {
+          if (!carousel) return 0;
+          return Math.max(0, carousel.scrollWidth - carousel.clientWidth);
+        }
+
+        if (prevBtn && carousel) {
+          prevBtn.addEventListener("click", function () {
+            var maxScroll = getMaxScrollLeft();
+            if (maxScroll <= 0) return;
+            if (carousel.scrollLeft <= 2) {
+              carousel.scrollTo({ left: maxScroll, behavior: "smooth" });
+            } else {
+              carousel.scrollBy({ left: -getStepWidth(), behavior: "smooth" });
+            }
+          });
+        }
+
+        if (nextBtn && carousel) {
+          nextBtn.addEventListener("click", function () {
+            var maxScroll = getMaxScrollLeft();
+            if (maxScroll <= 0) return;
+            if (carousel.scrollLeft >= maxScroll - 2) {
+              carousel.scrollTo({ left: 0, behavior: "smooth" });
+            } else {
+              carousel.scrollBy({ left: getStepWidth(), behavior: "smooth" });
+            }
+          });
+        }
+
+        var isWrapping = false;
+        if (carousel) {
+          carousel.addEventListener("scroll", function () {
+            if (isWrapping) return;
+            var maxScroll = getMaxScrollLeft();
+            if (maxScroll <= 0) return;
+            if (carousel.scrollLeft >= maxScroll - 1) {
+              isWrapping = true;
+              carousel.style.scrollBehavior = "auto";
+              carousel.scrollLeft = 0;
+              carousel.style.scrollBehavior = "";
+              setTimeout(function () {
+                isWrapping = false;
+              }, 80);
+            }
+          });
+        }
+
+        for (var j = 0; j < filterButtons.length; j++) {
+          filterButtons[j].addEventListener("click", function () {
+            var selected = this.getAttribute("data-filter");
+            for (var k = 0; k < filterButtons.length; k++) {
+              var btn = filterButtons[k];
+              var active = btn === this;
+              btn.setAttribute("aria-pressed", active ? "true" : "false");
+              if (active) {
+                btn.className =
+                  "project-filter inline-flex items-center px-4 py-1.5 rounded-full bg-dark-secondary-container text-dark-on-secondary-container border border-dark-secondary transition-colors duration-state-change ease-state-change";
+              } else {
+                btn.className =
+                  "project-filter inline-flex items-center px-4 py-1.5 rounded-full bg-dark-surface-container text-dark-on-surface-variant border border-dark-outline-variant hover:border-dark-secondary hover:text-dark-on-surface transition-colors duration-state-change ease-state-change";
+              }
+            }
+            for (var m = 0; m < cards.length; m++) {
+              var card = cards[m];
+              var cat = card.getAttribute("data-category");
+              if (selected === "all" || cat === selected) {
+                card.classList.remove("hidden");
+              } else {
+                card.classList.add("hidden");
+              }
+            }
+            if (carousel) {
+              carousel.scrollTo({ left: 0, behavior: "smooth" });
+            }
+          });
+        }
+
+        // Modal Detail Sertifikat
+        var certModal = document.getElementById("cert-modal");
+        var certTitle = document.getElementById("cert-modal-title");
+        var certIssuer = document.getElementById("cert-modal-issuer");
+        var certDesc = document.getElementById("cert-modal-desc");
+        var certImgWrap = document.getElementById("cert-modal-img-wrap");
+        var certImg = document.getElementById("cert-modal-img");
+        var closeCertTop = document.getElementById("close-cert-modal");
+        var closeCertBottom = document.getElementById("close-cert-modal-btn");
+        var openCertButtons = document.querySelectorAll(".open-cert-modal");
+
+        function closeModal() {
+          if (certModal) certModal.classList.add("hidden");
+        }
+
+        for (var c = 0; c < openCertButtons.length; c++) {
+          openCertButtons[c].addEventListener("click", function () {
+            var title = this.getAttribute("data-cert-title") || "";
+            var issuer = this.getAttribute("data-cert-issuer") || "";
+            var desc = this.getAttribute("data-cert-desc") || "";
+            var img = this.getAttribute("data-cert-img") || "";
+
+            if (certTitle) certTitle.textContent = title;
+            if (certIssuer) certIssuer.textContent = issuer;
+            if (certDesc) certDesc.textContent = desc;
+
+            if (img && certImg && certImgWrap) {
+              certImg.src = img;
+              certImgWrap.classList.remove("hidden");
+            } else if (certImgWrap) {
+              certImgWrap.classList.add("hidden");
+            }
+
+            if (certModal) certModal.classList.remove("hidden");
+          });
+        }
+
+        if (closeCertTop) closeCertTop.addEventListener("click", closeModal);
+        if (closeCertBottom)
+          closeCertBottom.addEventListener("click", closeModal);
+        if (certModal) {
+          certModal.addEventListener("click", function (e) {
+            if (e.target === certModal) closeModal();
+          });
+        }
+        document.addEventListener("keydown", function (e) {
+          if (e.key === "Escape") closeModal();
+        });
+      })();
+    </script>
+  </body>
+</html>
