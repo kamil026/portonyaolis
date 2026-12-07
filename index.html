@@ -484,16 +484,18 @@
                 </h2>
               </div>
 
-              <div class="lg:col-span-7 flex flex-col gap-gutter-md max-w-prose">
+              <div
+                class="lg:col-span-7 flex flex-col gap-gutter-md max-w-prose"
+              >
                 <p
                   class="font-body text-body-md text-dark-on-surface-variant text-pretty"
                   data-design-text-token="body-md"
                 >
                   Sebagai lulusan Teknik Informatika dengan pengalaman IT
                   Support, saya terbiasa menangani kebutuhan teknis mulai dari
-                  perancangan atau pengembangan. Hal ini membantu saya
-                  memahami kendala pengguna secara langsung sekaligus menyusun
-                  solusi teknis atau antarmuka yang tepat sasaran.
+                  perancangan atau pengembangan. Hal ini membantu saya memahami
+                  kendala pengguna secara langsung sekaligus menyusun solusi
+                  teknis atau antarmuka yang tepat sasaran.
                 </p>
                 <p
                   class="font-body text-body-md text-dark-on-surface-variant text-pretty"
@@ -1302,8 +1304,7 @@
               <p
                 class="font-body text-body-md text-dark-on-surface-variant max-w-md"
                 data-design-text-token="body-md"
-              >
-              </p>
+              ></p>
             </div>
 
             <!-- Grid 2 di atas, 2 di bawah -->
@@ -1345,7 +1346,9 @@
                     class="font-body text-body-md text-dark-on-surface-variant pt-gutter-xs"
                     data-design-text-token="body-md"
                   >
-                    Penyelesaian kursus pengenalan Java melalui pemahaman teori dan praktik dasar pemrograman, logika alur program, serta konsep berorientasi objek.
+                    Penyelesaian kursus pengenalan Java melalui pemahaman teori
+                    dan praktik dasar pemrograman, logika alur program, serta
+                    konsep berorientasi objek.
                   </p>
                 </div>
                 <div
@@ -1478,7 +1481,9 @@
                     class="font-body text-body-md text-dark-on-surface-variant pt-gutter-xs"
                     data-design-text-token="body-md"
                   >
-                    Pembelajaran fondasi pemrograman, logika komputasional, alur kerja pengembangan perangkat lunak, serta praktik menulis kode yang terstruktur.
+                    Pembelajaran fondasi pemrograman, logika komputasional, alur
+                    kerja pengembangan perangkat lunak, serta praktik menulis
+                    kode yang terstruktur.
                   </p>
                 </div>
                 <div
@@ -1854,8 +1859,24 @@
         var closeCertBottom = document.getElementById("close-cert-modal-btn");
         var openCertButtons = document.querySelectorAll(".open-cert-modal");
 
+        var certErrorNote = document.getElementById("cert-modal-img-error");
+        if (!certErrorNote && certImgWrap && certImgWrap.parentNode) {
+          certErrorNote = document.createElement("p");
+          certErrorNote.id = "cert-modal-img-error";
+          certErrorNote.className =
+            "hidden font-label text-label-sm text-dark-error bg-dark-error-container/20 border border-dark-error/40 rounded-md px-3 py-2";
+          certImgWrap.parentNode.insertBefore(
+            certErrorNote,
+            certImgWrap.nextSibling
+          );
+        }
+
         function closeModal() {
           if (certModal) certModal.classList.add("hidden");
+          if (certImg) {
+            certImg.onload = null;
+            certImg.onerror = null;
+          }
         }
 
         for (var c = 0; c < openCertButtons.length; c++) {
@@ -1863,15 +1884,36 @@
             var title = this.getAttribute("data-cert-title") || "";
             var issuer = this.getAttribute("data-cert-issuer") || "";
             var desc = this.getAttribute("data-cert-desc") || "";
-            var img = this.getAttribute("data-cert-img") || "";
+            var rawImg = (this.getAttribute("data-cert-img") || "").trim();
 
             if (certTitle) certTitle.textContent = title;
             if (certIssuer) certIssuer.textContent = issuer;
             if (certDesc) certDesc.textContent = desc;
+            if (certErrorNote) {
+              certErrorNote.textContent = "";
+              certErrorNote.classList.add("hidden");
+            }
 
-            if (img && certImg && certImgWrap) {
-              certImg.src = img;
+            if (rawImg && certImg && certImgWrap) {
               certImgWrap.classList.remove("hidden");
+              certImg.classList.remove("hidden");
+              certImg.onload = function () {
+                if (certErrorNote) {
+                  certErrorNote.classList.add("hidden");
+                }
+              };
+              certImg.onerror = function () {
+                certImg.classList.add("hidden");
+                certImgWrap.classList.add("hidden");
+                if (certErrorNote) {
+                  certErrorNote.textContent =
+                    "Gambar sertifikat belum dapat dimuat (" +
+                    rawImg +
+                    "). Pastikan nama file dan huruf besar/kecil di folder images/ sudah sesuai.";
+                  certErrorNote.classList.remove("hidden");
+                }
+              };
+              certImg.src = encodeURI(rawImg);
             } else if (certImgWrap) {
               certImgWrap.classList.add("hidden");
             }
